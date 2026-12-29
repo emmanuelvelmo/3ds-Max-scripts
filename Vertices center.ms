@@ -1,10 +1,8 @@
 -- VARIABLES GLOBALES
-
 centro_capturado = undefined -- Centro calculado en coordenadas locales
 ventana_centro_vertices = undefined -- Referencia a la ventana principal
 
 -- FUNCIONES
-
 -- Verifica que exista un único objeto seleccionado
 fn verificar_objeto obj_seleccionado =
 (
@@ -137,7 +135,6 @@ fn mover_objeto =
 )
 
 -- INTERFAZ
-
 rollout ventana_centro_vertices "Vertices center"
 (
     button btn_capturar "Capture center" pos:[10,10] width:90 height:24
@@ -167,7 +164,6 @@ rollout ventana_centro_vertices "Vertices center"
 )
 
 -- PUNTO DE PARTIDA
-
 try
 (
     destroyDialog ventana_centro_vertices
