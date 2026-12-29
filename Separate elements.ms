@@ -4,7 +4,6 @@ cantidad_elementos = 0 -- Cantidad de elementos generados
 ventana_separar = undefined -- Referencia a la ventana principal
 
 -- FUNCIONES
-
 -- Verifica si el objeto es válido para el proceso
 fn verificar_objeto obj_seleccionado =
 (
